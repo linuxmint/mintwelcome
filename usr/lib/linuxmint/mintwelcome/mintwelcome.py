@@ -6,7 +6,10 @@ import platform
 import subprocess
 
 import apt
+
 import gi
+from gi.repository import GLib
+GLib.set_prgname("mintwelcome")
 
 gi.require_version("Gtk", "3.0")
 from gi.repository import Gtk
